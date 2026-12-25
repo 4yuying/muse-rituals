@@ -1,8 +1,6 @@
 # muse-rituals
 
 > Low-pressure daily rituals, emotional care cues, and anti-annoyance proactive rules for your AI companion on Meta Muse.
->
-> 幫你的 Meta Muse 建立自然不打擾的陪伴節奏：情緒與邊界偵測（`nextCareCue`）、早午晚安陪伴儀式、以及靜音低打擾主動互動原則。
 
 Extracted and generalized from **Cyrene-Agent**'s `relationship-log.ts`, `daily-rituals.ts`, and proactive policy.
 
