@@ -8,13 +8,13 @@ Extracted and generalized from **Cyrene-Agent**'s `relationship-log.ts`, `daily-
 
 ---
 
-## Safe Installation Workflow (v0.1.1)
+## Safe Installation Workflow (v0.2.0)
 
 No scripts execute automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned tag `v0.1.1`):
+1. **Read-only inspect** (pinned tag `v0.2.0`):
    ```bash
-   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/muse-rituals.git
+   git clone --branch v0.2.0 --depth 1 https://github.com/4yuying/muse-rituals.git
    ```
    Review `install-manifest.json` and the skills you plan to copy.
 2. **Back up** `SOUL.md` if you plan to merge `PROACTIVE_POLICY.md` or `SOCIAL_SILENCE.md`.
@@ -47,7 +47,8 @@ muse-rituals/
 ├── LICENSE
 ├── templates/
 │   ├── PROACTIVE_POLICY.md         # Quiet hours & low-disturbance boundaries
-│   └── SOCIAL_SILENCE.md           # Right to stay silent & short social replies
+│   ├── SOCIAL_SILENCE.md           # Right to stay silent & short social replies
+│   └── ATTENTION_GATE.md           # Pre-speak focus & value judgment gate
 ├── skills/
 │   ├── daily-rituals/SKILL.md      # Morning/afternoon/evening + Muse mapping
 │   ├── partner-diary/SKILL.md      # Diary path, retention & privacy spec

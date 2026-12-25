@@ -6,13 +6,13 @@
 
 ---
 
-## 安全安裝流程（固定版本 `v0.1.1`）
+## 安全安裝流程（固定版本 `v0.2.0`）
 
 本專案**不會自動執行任何腳本**（詳見 [`install-manifest.json`](./install-manifest.json)）。
 
-1. **唯讀審查**（固定 tag `v0.1.1`）：
+1. **唯讀審查**（固定 tag `v0.2.0`）：
    ```bash
-   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/muse-rituals.git
+   git clone --branch v0.2.0 --depth 1 https://github.com/4yuying/muse-rituals.git
    ```
 2. **備份**既有的 `SOUL.md`（若打算合併 `PROACTIVE_POLICY.md` 或 `SOCIAL_SILENCE.md`）。
 3. **檢視 diff** 再決定要加入的內容。

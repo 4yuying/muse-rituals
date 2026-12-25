@@ -2,6 +2,13 @@
 
 All notable changes to `muse-rituals` are documented in this file.
 
+## [0.2.0] - 2026-12-25
+
+### Added
+- `templates/ATTENTION_GATE.md` — pre-speak judgment gate (quiet hours → active focus → unanswered nudge → real value) before proactive check-ins.
+- Updated `install-manifest.json` and README docs.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.2.0` GitHub Release.
+
 ## [0.1.1] - 2026-12-25
 
 ### Added

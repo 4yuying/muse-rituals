@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "module": "muse-rituals",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "autoExecuteScripts": false,
   "skills": [
     {
@@ -36,7 +36,7 @@
     {
       "target": "SOUL.md",
       "action": "optional-merge-with-backup",
-      "sources": ["templates/PROACTIVE_POLICY.md", "templates/SOCIAL_SILENCE.md"],
+      "sources": ["templates/PROACTIVE_POLICY.md", "templates/SOCIAL_SILENCE.md", "templates/ATTENTION_GATE.md"],
       "note": "Always back up SOUL.md and respect Muse native quiet hours first."
     }
   ],
