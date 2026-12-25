@@ -1,0 +1,12 @@
+# Changelog
+
+All notable changes to `muse-rituals` are documented in this file.
+
+## [0.1.0] - 2026-12-25
+
+### Added
+- `skills/partner-diary/SKILL.md` with explicit storage path (`workspace/partner-diary/YYYY-MM-DD.md`), 30-day retention guidance, sensitive-content exclusions, and next-day recall rules.
+- `skills/daily-rituals/SKILL.md` with Muse proactivity & quiet-hours mapping, conflict precedence, copy-paste schedule examples, and "try one slot first" guidance.
+- `skills/relationship-care/SKILL.md` marked optional (prefer folding into `SOUL.md`), with `When NOT to use` boundaries.
+- `templates/PROACTIVE_POLICY.md`, `templates/SOCIAL_SILENCE.md`, and manual `helpers/event-claim.mjs` dedup helper.
+- `install-manifest.json`, safe 5-step install workflow, and uninstall/rollback instructions.

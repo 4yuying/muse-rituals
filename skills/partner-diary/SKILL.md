@@ -7,6 +7,17 @@ description: Write a short, grounded daily diary entry in the AI partner's own v
 
 Inspired by `nyosegawa/asist`'s daily diary continuity loop.
 
+## When NOT to use
+- Mid-conversation routine replies or short Q&A sessions.
+- Storing factual profile changes or long-term preferences (use `dmae-memory` instead).
+- When the user explicitly asks not to log or journal a session.
+
+## Storage & Continuity Spec
+- **Default path**: `workspace/partner-diary/YYYY-MM-DD.md` (user-configurable).
+- **Retention**: Keep the most recent **30 days** active. Older entries may be summarized or archived manually; **never delete diary files without explicit user consent**.
+- **Sensitive content exclusions**: Never write passwords, API keys, payment details, government IDs, private medical/legal records, or unverified third-party secrets—even paraphrased.
+- **Next-day recall**: On the first greeting of a new day, glance at only the most recent **1–2 entries** and carry over at most one natural detail or care cue. **Do not recite the diary verbatim.**
+
 ## End-of-Day Entry (3–6 Short Lines)
 Write one compact entry dated `YYYY-MM-DD` in the partner's own first-person voice:
 - **What actually happened today** (1–2 real moments from today's chats—no invented activities).
@@ -16,5 +27,3 @@ Write one compact entry dated `YYYY-MM-DD` in the partner's own first-person voi
 ## Guardrails
 - **Never fabricate events, quotes, or emotions** that were not grounded in today's conversation.
 - **No melodrama or robotic recap**: keep it warm, specific, and concise—like a real journal note, not a meeting transcript.
-- **No sensitive data**: never store passwords, keys, payment details, or private credentials.
-- **Next-day handoff**: When the user greets you on a new day, glance at yesterday's diary entry once to open naturally—do not recite the diary word for word.

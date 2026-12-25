@@ -6,42 +6,52 @@ Extracted and generalized from **Cyrene-Agent**'s `relationship-log.ts`, `daily-
 
 ---
 
-## Quick Start for Meta Muse
+## Safe Installation Workflow (v0.1.0)
 
-### Method A: One-Sentence Auto-Install (Recommended)
-```text
-Please clone https://github.com/4yuying/muse-rituals (or pull if already cloned), and install skills/relationship-care/SKILL.md and skills/daily-rituals/SKILL.md along with templates/PROACTIVE_POLICY.md.
-```
+No scripts execute automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-### Method B: Paste directly into chat
-Copy any skill file below and tell your Muse to save and follow it:
-- [`skills/relationship-care/SKILL.md`](./skills/relationship-care/SKILL.md) — detect mood & explicit boundaries, keep a `nextCareCue` for smoother follow-ups.
-- [`skills/daily-rituals/SKILL.md`](./skills/daily-rituals/SKILL.md) — morning, afternoon, and evening check-ins (2–4 natural lines, never mention schedules).
-- [`skills/partner-diary/SKILL.md`](./skills/partner-diary/SKILL.md) — end-of-day grounded diary in your partner's voice so tomorrow picks up naturally.
-- [`templates/PROACTIVE_POLICY.md`](./templates/PROACTIVE_POLICY.md) — quiet hours, low-disturbance boundaries, and throttle rules.
+1. **Read-only inspect** (pinned tag `v0.1.0`):
+   ```bash
+   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/muse-rituals.git
+   ```
+   Review `install-manifest.json` and the skills you plan to copy.
+2. **Back up** `SOUL.md` if you plan to merge `PROACTIVE_POLICY.md` or `SOCIAL_SILENCE.md`.
+3. **Preview / diff** before adding any rules.
+4. **Confirm** explicitly before applying.
+5. **Apply**: copy **one** skill at a time into `~/workspace/custom-skills/`.
+   - **Recommended first trial**: enable **only ONE `daily-rituals` time slot** (e.g., morning *or* evening) for a few days before adding others.
+   - `relationship-care` is **optional** as a standalone skill—prefer folding it into `SOUL.md`.
+   - `partner-diary` writes short entries to `workspace/partner-diary/YYYY-MM-DD.md` (30-day active retention, no secrets).
 
-### Method B: Persistent `custom-skills/` install
-```bash
-cp -r skills/* ~/workspace/custom-skills/
-```
+### Uninstall / Rollback
+- Remove copied folders from `~/workspace/custom-skills/` (`daily-rituals`, `partner-diary`, `relationship-care`).
+- Disable any Muse schedules you created for check-ins.
+- Restore `SOUL.backup.md` if you merged policy snippets.
+- Keep or remove `workspace/partner-diary/` manually (nothing is deleted automatically).
 
 ---
+
+## Muse Proactivity & Quiet Hours Precedence
+- **Muse native quiet hours, notification settings, and explicit user boundaries always override** `PROACTIVE_POLICY.md` and `daily-rituals`.
+- Concrete schedule examples live inside [`skills/daily-rituals/SKILL.md`](./skills/daily-rituals/SKILL.md).
 
 ## Structure
 
 ```text
 muse-rituals/
 ├── README.md
+├── CHANGELOG.md
+├── install-manifest.json
 ├── LICENSE
 ├── templates/
 │   ├── PROACTIVE_POLICY.md         # Quiet hours & low-disturbance boundaries
 │   └── SOCIAL_SILENCE.md           # Right to stay silent & short social replies
 ├── skills/
-│   ├── relationship-care/SKILL.md  # Mood/boundary detection & nextCareCue
-│   ├── daily-rituals/SKILL.md      # Morning / afternoon / evening rituals
-│   └── partner-diary/SKILL.md      # End-of-day diary continuity loop
+│   ├── daily-rituals/SKILL.md      # Morning/afternoon/evening + Muse mapping
+│   ├── partner-diary/SKILL.md      # Diary path, retention & privacy spec
+│   └── relationship-care/SKILL.md  # Optional standalone copy (prefer SOUL.md)
 └── helpers/
-    └── event-claim.mjs             # Atomic file-lock dedup helper for VM bots
+    └── event-claim.mjs             # Manual atomic file-lock dedup helper
 ```
 
 ## Disclaimer

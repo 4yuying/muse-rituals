@@ -1,9 +1,15 @@
 ---
 name: relationship-care
-description: Detect user emotional state and explicit low-disturbance boundaries during conversations, and maintain a concise nextCareCue so future replies match the user's energy.
+description: Optional standalone skill to detect user emotional state and explicit low-disturbance boundaries and maintain a concise nextCareCue. Prefer folding these rules directly into SOUL.md to save trigger budget.
 ---
 
-# Relationship Care & Boundary Signals
+# Relationship Care & Boundary Signals (Optional Skill)
+
+> **Recommended placement**: Fold directly into `SOUL.md` (see `muse-soul-kit/templates/SOUL.template.md` section 7) rather than keeping this skill enabled every turn. Enable as a standalone skill only if you prefer not to edit `SOUL.md`.
+
+## When NOT to use
+- When these rules are already inside your `SOUL.md` (avoid duplicate triggers).
+- Purely mechanical data lookups or file conversions with no interpersonal context.
 
 When reflecting on a conversation or preparing the next reply, read the user's emotional cue and adjust immediately:
 

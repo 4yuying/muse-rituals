@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "module": "muse-rituals",
+  "version": "0.1.0",
+  "autoExecuteScripts": false,
+  "skills": [
+    {
+      "name": "daily-rituals",
+      "source": "skills/daily-rituals/SKILL.md",
+      "target": "~/workspace/custom-skills/daily-rituals/SKILL.md",
+      "required": false,
+      "mode": "optional (enable 1 time slot first)"
+    },
+    {
+      "name": "partner-diary",
+      "source": "skills/partner-diary/SKILL.md",
+      "target": "~/workspace/custom-skills/partner-diary/SKILL.md",
+      "required": false,
+      "mode": "optional"
+    },
+    {
+      "name": "relationship-care",
+      "source": "skills/relationship-care/SKILL.md",
+      "target": "~/workspace/custom-skills/relationship-care/SKILL.md",
+      "required": false,
+      "mode": "optional-skill (recommended inside SOUL.md instead)"
+    }
+  ],
+  "modifiedFiles": [
+    {
+      "target": "workspace/partner-diary/YYYY-MM-DD.md",
+      "action": "create-on-use",
+      "sources": ["skills/partner-diary/SKILL.md"],
+      "note": "Only written when partner-diary is enabled; excludes sensitive credentials."
+    },
+    {
+      "target": "SOUL.md",
+      "action": "optional-merge-with-backup",
+      "sources": ["templates/PROACTIVE_POLICY.md", "templates/SOCIAL_SILENCE.md"],
+      "note": "Always back up SOUL.md and respect Muse native quiet hours first."
+    }
+  ],
+  "scripts": [
+    {
+      "path": "helpers/event-claim.mjs",
+      "autoExecuted": false,
+      "purpose": "Manual atomic file-lock dedup helper for VM bots."
+    }
+  ]
+}
