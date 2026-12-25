@@ -2,6 +2,13 @@
 
 All notable changes to `muse-rituals` are documented in this file.
 
+## [0.2.1] - 2026-12-25
+
+### Added
+- Copy-pasteable Muse proactivity preference prompt examples (EN & zh-TW) in `templates/ATTENTION_GATE.md`.
+- `README.ja.md` and unified EN / zh-TW / JA language-switcher header.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.2.1` GitHub Release.
+
 ## [0.2.0] - 2026-12-25
 
 ### Added

@@ -1,18 +1,18 @@
 # muse-rituals
 
-[English](./README.md) | **繁體中文 (台灣)**
+[English](./README.md) | **繁體中文 (台灣)** | [日本語](./README.ja.md)
 
 > 幫你的 Meta Muse 建立低打擾、像真人陪伴一樣的日常節奏：早午晚安儀式、每日日記、`nextCareCue` 情緒邊界與安靜時段原則。
 
 ---
 
-## 安全安裝流程（固定版本 `v0.2.0`）
+## 安全安裝流程（固定版本 `v0.2.1`）
 
 本專案**不會自動執行任何腳本**（詳見 [`install-manifest.json`](./install-manifest.json)）。
 
-1. **唯讀審查**（固定 tag `v0.2.0`）：
+1. **唯讀審查**（固定 tag `v0.2.1`）：
    ```bash
-   git clone --branch v0.2.0 --depth 1 https://github.com/4yuying/muse-rituals.git
+   git clone --branch v0.2.1 --depth 1 https://github.com/4yuying/muse-rituals.git
    ```
 2. **備份**既有的 `SOUL.md`（若打算合併 `PROACTIVE_POLICY.md` 或 `SOCIAL_SILENCE.md`）。
 3. **檢視 diff** 再決定要加入的內容。

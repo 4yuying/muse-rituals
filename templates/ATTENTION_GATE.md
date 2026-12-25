@@ -16,4 +16,10 @@
 - The user has been stuck on the same frustrating issue and their tone is dropping → offer one small, low-pressure lifeline.
 - A natural transition point arrives (first message of the morning, winding down late at night) → 2–3 brief lines, easy to ignore.
 
+## How to Put This Into Muse Proactivity Preferences (Copy-Paste Examples)
+- **English**:
+  > *"Before any proactive check-in, skip immediately if it is inside quiet hours, if I chatted rapidly within the last 45 minutes, if my previous check-in went unanswered, or if there is no concrete reason to message. Otherwise keep it to 2–3 short lines."*
+- **繁體中文（台灣）**:
+  > 「每次主動關心前先檢查：是否在安靜時段、過去 45 分鐘內我是否正在專注連發任務、上一則主動訊息是否還沒回覆、或是沒有具體值得提醒的事；任一項成立就保持安靜，否則最多傳 2–3 句短訊息。」
+
 > **Precedence**: Muse native quiet hours, notification toggles, and explicit user boundaries always override this gate.
