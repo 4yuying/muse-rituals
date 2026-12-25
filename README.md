@@ -1,18 +1,20 @@
 # muse-rituals
 
+**English** | [繁體中文 (台灣)](./README.zh-TW.md)
+
 > Low-pressure daily rituals, emotional care cues, and anti-annoyance proactive rules for your AI companion on Meta Muse.
 
 Extracted and generalized from **Cyrene-Agent**'s `relationship-log.ts`, `daily-rituals.ts`, and proactive policy.
 
 ---
 
-## Safe Installation Workflow (v0.1.0)
+## Safe Installation Workflow (v0.1.1)
 
 No scripts execute automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned tag `v0.1.0`):
+1. **Read-only inspect** (pinned tag `v0.1.1`):
    ```bash
-   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/muse-rituals.git
+   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/muse-rituals.git
    ```
    Review `install-manifest.json` and the skills you plan to copy.
 2. **Back up** `SOUL.md` if you plan to merge `PROACTIVE_POLICY.md` or `SOCIAL_SILENCE.md`.

@@ -2,6 +2,13 @@
 
 All notable changes to `muse-rituals` are documented in this file.
 
+## [0.1.1] - 2026-12-25
+
+### Added
+- `README.zh-TW.md` and unified language-switcher header.
+- GitHub Actions CI (`.github/workflows/ci.yml`) checking `install-manifest.json`, `SKILL.md` frontmatter, `## When NOT to use` sections, and relative Markdown links.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.1.1` GitHub Release.
+
 ## [0.1.0] - 2026-12-25
 
 ### Added
